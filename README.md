@@ -45,5 +45,5 @@ streamlit_app.py  web app
 
 ## Screenshots
 
-![Fake news result](fake_result.png,fake_result1.png)
-![Real news result](real_result.png,real_result1.png)
+![Fake news result](fake_result.png)
+![Real news result](real_result.png)
