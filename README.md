@@ -42,3 +42,8 @@ streamlit_app.py  web app
 - The model learns writing style, it does not verify facts.
 - The dataset is mostly US political news, so other topics may be less accurate.
 - Always verify important news from trusted sources.
+
+## Screenshots
+
+![Fake news result](fake_result.png,fake_result1.png)
+![Real news result](real_result.png,real_result1.png)
