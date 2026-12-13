@@ -1,0 +1,11 @@
+# Large dataset (download from Kaggle, see README)
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Trained model (users can create it with: python train.py)
+model/*.joblib
